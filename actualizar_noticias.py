@@ -956,14 +956,14 @@ def fetch_news_from_google_rss() -> List[Dict[str, str]]:
 
 
 # ==============================================================================
-# GENERACIÓN DEL ARCHIVO INDEX.HTML (ESTILO GOOGLE CLARO · 100% ENLACES INTERNOS)
+# GENERACIÓN DEL ARCHIVO INDEX.HTML (ESTILO GOOGLE CLARO · ENLACES COMPATIBLES CON SANDBOX)
 # ==============================================================================
 
 def build_html(news_list: List[Dict[str, str]]) -> str:
     """
     Construye index.html con diseño claro estilo Google (Light Mode),
     sin enlaces externos a periódicos y con todos los botones apuntando a los
-    servicios específicos de ElectricistaValencia.Com con target="_top".
+    servicios específicos de ElectricistaValencia.Com con target="_blank" rel="noopener noreferrer".
     """
     now_es = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=1)))
     day_now = now_es.day
@@ -1015,7 +1015,7 @@ def build_html(news_list: List[Dict[str, str]]) -> str:
                 <div class="service-match-label">
                     Servicio recomendado: <strong>{service_name_esc}</strong>
                 </div>
-                <a href="{service_url_esc}" target="_top" class="read-more-btn">
+                <a href="{service_url_esc}" target="_blank" rel="noopener noreferrer" class="read-more-btn">
                     <span>{service_btn_esc}</span>
                     <span class="btn-arrow" aria-hidden="true">→</span>
                 </a>
@@ -1569,7 +1569,7 @@ def build_html(news_list: List[Dict[str, str]]) -> str:
 
     <header class="site-header">
         <div class="header-inner">
-            <a href="{URL_INICIO}" class="brand-link" target="_top">
+            <a href="{URL_INICIO}" class="brand-link" target="_blank" rel="noopener noreferrer">
                 <div class="brand-logo" aria-hidden="true">⚡</div>
                 <div class="brand-titles">
                     <span class="brand-name">Electricista<span>Valencia</span>.Com</span>
@@ -1579,10 +1579,10 @@ def build_html(news_list: List[Dict[str, str]]) -> str:
 
             <div class="header-right">
                 <span class="update-pill">Actualizado el {html.escape(updated_str)}</span>
-                <a href="{URL_SERVICIOS}" target="_top" class="secondary-header-btn">
+                <a href="{URL_SERVICIOS}" target="_blank" rel="noopener noreferrer" class="secondary-header-btn">
                     Ver todos los servicios
                 </a>
-                <a href="{URL_CONTACTO}" target="_top" class="primary-header-btn">
+                <a href="{URL_CONTACTO}" target="_blank" rel="noopener noreferrer" class="primary-header-btn">
                     Contactar con un instalador
                 </a>
             </div>
@@ -1633,7 +1633,7 @@ def build_html(news_list: List[Dict[str, str]]) -> str:
             </div>
             <div class="help-item">
                 <h3>🤝 Atención cercana en toda Valencia</h3>
-                <p>Consulta nuestro <a href="{URL_SERVICIOS}" target="_top" style="color: var(--google-blue); font-weight: 700;">catálogo completo de servicios eléctricos</a> o revisa <a href="{URL_BARRIOS}" target="_top" style="color: var(--google-blue); font-weight: 700;">todos los barrios donde trabajamos</a>.</p>
+                <p>Consulta nuestro <a href="{URL_SERVICIOS}" target="_blank" rel="noopener noreferrer" style="color: var(--google-blue); font-weight: 700;">catálogo completo de servicios eléctricos</a> o revisa <a href="{URL_BARRIOS}" target="_blank" rel="noopener noreferrer" style="color: var(--google-blue); font-weight: 700;">todos los barrios donde trabajamos</a>.</p>
             </div>
         </div>
     </section>
@@ -1641,7 +1641,7 @@ def build_html(news_list: List[Dict[str, str]]) -> str:
     <footer>
         <div class="footer-inner">
             <p><strong>ElectricistaValencia.Com</strong> · Tu instalador electricista autorizado de confianza en Valencia y Comunidad Valenciana.</p>
-            <a href="{URL_CONTACTO}" target="_top" class="footer-contact-btn">
+            <a href="{URL_CONTACTO}" target="_blank" rel="noopener noreferrer" class="footer-contact-btn">
                 📞 Contactar ahora con ElectricistaValencia.Com →
             </a>
         </div>
@@ -1699,6 +1699,12 @@ def build_json_payload(news_list: List[Dict[str, Any]]) -> Dict[str, Any]:
 
     items_json: List[Dict[str, str]] = []
     for item in news_list:
+        raw_url = (item.get("service_url") or URL_SERVICIOS).strip()
+        if raw_url.startswith("/"):
+            raw_url = "https://www.electricistavalencia.com" + raw_url
+        elif not raw_url.startswith("https://www.electricistavalencia.com/"):
+            raw_url = URL_SERVICIOS
+
         items_json.append(
             {
                 "id": item.get("id", ""),
@@ -1713,7 +1719,7 @@ def build_json_payload(news_list: List[Dict[str, Any]]) -> Dict[str, Any]:
                 "recomendacion": item.get("friendly_tip", ""),
                 "servicio_nombre": item.get("service_name", ""),
                 "texto_boton": item.get("service_btn", ""),
-                "url_servicio": item.get("service_url", ""),
+                "url_servicio": raw_url,
             }
         )
 

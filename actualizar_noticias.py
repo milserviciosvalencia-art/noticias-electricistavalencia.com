@@ -1686,9 +1686,55 @@ def build_html(news_list: List[Dict[str, str]]) -> str:
     return html_doc
 
 
+def build_json_payload(news_list: List[Dict[str, Any]]) -> Dict[str, Any]:
+    """
+    Construye la estructura limpia y serializable para noticias.json,
+    lista para ser consumida mediante fetch() desde un bloque 'Insertar código' en Google Sites.
+    """
+    now_es = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=1)))
+    day_now = now_es.day
+    month_now = MESES_ES.get(now_es.month, "")
+    year_now = now_es.year
+    updated_str = f"{day_now} de {month_now} de {year_now}"
+
+    items_json: List[Dict[str, str]] = []
+    for item in news_list:
+        items_json.append(
+            {
+                "id": item.get("id", ""),
+                "titulo": item.get("title", ""),
+                "fecha": item.get("date_short", ""),
+                "fecha_larga": item.get("date_long", ""),
+                "fecha_iso": item.get("date_iso", ""),
+                "medio": item.get("source", ""),
+                "categoria_clave": item.get("category_key", ""),
+                "categoria": item.get("category_label", ""),
+                "consejo": item.get("advice_comment", ""),
+                "recomendacion": item.get("friendly_tip", ""),
+                "servicio_nombre": item.get("service_name", ""),
+                "texto_boton": item.get("service_btn", ""),
+                "url_servicio": item.get("service_url", ""),
+            }
+        )
+
+    return {
+        "actualizado": updated_str,
+        "actualizado_iso": now_es.isoformat(),
+        "total": len(items_json),
+        "urls": {
+            "inicio": URL_INICIO,
+            "servicios": URL_SERVICIOS,
+            "contacto": URL_CONTACTO,
+            "barrios": URL_BARRIOS,
+        },
+        "noticias": items_json,
+    }
+
+
 def main() -> int:
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    output_path = os.path.join(script_dir, "index.html")
+    output_html_path = os.path.join(script_dir, "index.html")
+    output_json_path = os.path.join(script_dir, "noticias.json")
 
     print("=" * 72)
     print("💡 ACTUALIZADOR DE NOTICIAS Y SERVICIOS - ELECTRICISTAVALENCIA.COM")
@@ -1696,11 +1742,16 @@ def main() -> int:
 
     news_items = fetch_news_from_google_rss()
     html_content = build_html(news_items)
+    json_payload = build_json_payload(news_items)
 
-    with open(output_path, "w", encoding="utf-8") as f:
+    with open(output_html_path, "w", encoding="utf-8") as f:
         f.write(html_content)
 
-    print(f"[OK] Archivo generado correctamente en: {output_path}")
+    with open(output_json_path, "w", encoding="utf-8") as f:
+        json.dump(json_payload, f, ensure_ascii=False, indent=2)
+
+    print(f"[OK] Archivo HTML generado correctamente en: {output_html_path}")
+    print(f"[OK] Archivo JSON generado correctamente en: {output_json_path}")
     return 0
 
 

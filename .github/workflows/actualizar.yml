@@ -29,14 +29,14 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python actualizar_noticias.py
 
-      - name: Hacer Commit y Push del index.html actualizado
+      - name: Hacer Commit y Push de index.html y noticias.json actualizados
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add index.html
+          git add index.html noticias.json
           if git diff --staged --quiet; then
-            echo "No hay cambios en index.html para confirmar."
+            echo "No hay cambios en index.html ni noticias.json para confirmar."
           else
-            git commit -m "⚡ Actualización automática de noticias preventivas ($(date +'%Y-%m-%d'))"
+            git commit -m "⚡ Actualización automática de noticias y consejos ($(date +'%Y-%m-%d'))"
             git push
           fi

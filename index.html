@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualidad y Consejos de Electricidad en Valencia | ElectricistaValencia.Com</title>
+    <meta name="description" content="Noticias actuales sobre iluminación LED, ahorro energético, cuadros eléctricos, electrodomésticos y mantenimiento en Valencia, con consejos prácticos de ElectricistaValencia.Com.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-page: #f8f9fa;
+            --bg-surface: #ffffff;
+            --bg-soft-blue: #e8f0fe;
+            --bg-advice: #f1f7fe;
+            --border-card: #dadce0;
+            --border-focus: #1a73e8;
+            --google-blue: #1a73e8;
+            --google-blue-hover: #1557b0;
+            --google-blue-dark: #174ea6;
+            --text-main: #1f1f1f;
+            --text-secondary: #3c4043;
+            --radius-card: 16px;
+            --radius-btn: 10px;
+            --shadow-subtle: 0 1px 3px rgba(60, 64, 67, 0.12), 0 4px 12px rgba(60, 64, 67, 0.06);
+            --shadow-hover: 0 4px 16px rgba(26, 115, 232, 0.14);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            font-size: 18px;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Roboto', -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-main);
+            font-size: 1rem;
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* CABECERA LIMPIA ESTILO GOOGLE SITES */
+        .site-header {
+            background-color: var(--bg-surface);
+            border-bottom: 1px solid var(--border-card);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .brand-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.85rem;
+            text-decoration: none;
+            color: var(--text-main);
+        }
+
+        .brand-logo {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            background-color: var(--google-blue);
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+
+        .brand-titles {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-name {
+            font-family: 'Google Sans', 'Roboto', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-main);
+            line-height: 1.2;
+        }
+
+        .brand-name span {
+            color: var(--google-blue);
+        }
+
+        .brand-tagline {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+            flex-wrap: wrap;
+        }
+
+        .update-pill {
+            background-color: var(--bg-page);
+            border: 1px solid var(--border-card);
+            color: var(--text-secondary);
+            padding: 0.45rem 0.9rem;
+            border-radius: 999px;
+            font-size: 0.88rem;
+            font-weight: 500;
+        }
+
+        .secondary-header-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 48px;
+            padding: 0.65rem 1.2rem;
+            background-color: var(--bg-surface);
+            color: var(--google-blue);
+            border: 1px solid var(--google-blue);
+            font-size: 0.96rem;
+            font-weight: 700;
+            border-radius: var(--radius-btn);
+            text-decoration: none;
+            transition: background-color 0.15s ease;
+        }
+
+        .secondary-header-btn:hover {
+            background-color: var(--bg-soft-blue);
+        }
+
+        .primary-header-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 48px;
+            padding: 0.65rem 1.35rem;
+            background-color: var(--google-blue);
+            color: #ffffff;
+            font-size: 0.98rem;
+            font-weight: 700;
+            border-radius: var(--radius-btn);
+            text-decoration: none;
+            transition: background-color 0.15s ease;
+        }
+
+        .primary-header-btn:hover {
+            background-color: var(--google-blue-hover);
+        }
+
+        /* BLOQUE DE BIENVENIDA */
+        .intro-section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem 1.25rem;
+        }
+
+        .intro-card {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-card);
+            padding: 2rem 2.25rem;
+            box-shadow: var(--shadow-subtle);
+        }
+
+        .intro-badge {
+            display: inline-block;
+            background-color: var(--bg-soft-blue);
+            color: var(--google-blue-dark);
+            font-weight: 700;
+            font-size: 0.9rem;
+            padding: 0.35rem 0.9rem;
+            border-radius: 999px;
+            margin-bottom: 1rem;
+        }
+
+        .intro-card h1 {
+            font-family: 'Google Sans', 'Roboto', sans-serif;
+            font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+            font-weight: 700;
+            color: var(--text-main);
+            line-height: 1.3;
+            margin-bottom: 0.9rem;
+        }
+
+        .intro-lead {
+            font-size: 1.08rem;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            max-width: 980px;
+        }
+
+        /* CONTROLES DE FILTRADO Y BÚSQUEDA AMPLIOS */
+        .controls-bar {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0.75rem 1.5rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .filter-buttons {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            min-height: 48px;
+            padding: 0.6rem 1.15rem;
+            background-color: var(--bg-surface);
+            color: var(--text-main);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-btn);
+            font-family: inherit;
+            font-size: 0.95rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--google-blue);
+            color: var(--google-blue);
+        }
+
+        .filter-btn.active {
+            background-color: var(--google-blue);
+            color: #ffffff;
+            border-color: var(--google-blue);
+            font-weight: 700;
+        }
+
+        .search-box {
+            flex: 1;
+            min-width: 280px;
+            max-width: 360px;
+        }
+
+        .search-input {
+            width: 100%;
+            min-height: 48px;
+            padding: 0.65rem 1.1rem;
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-btn);
+            font-family: inherit;
+            font-size: 1rem;
+            color: var(--text-main);
+        }
+
+        .search-input:focus {
+            outline: 2px solid var(--google-blue);
+            border-color: var(--google-blue);
+        }
+
+        /* CUADRÍCULA AMPLIA: MÁXIMO 2 COLUMNAS EN ORDENADOR, 1 EN MÓVIL */
+        .main-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem 3rem;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.75rem;
+        }
+
+        .news-card {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-card);
+            box-shadow: var(--shadow-subtle);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: box-shadow 0.2s ease, border-color 0.2s ease;
+        }
+
+        .news-card:hover {
+            border-color: var(--google-blue);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .card-body {
+            padding: 1.75rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            flex: 1;
+        }
+
+        .card-meta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 1px solid var(--border-card);
+        }
+
+        .category-chip {
+            display: inline-block;
+            background-color: var(--bg-soft-blue);
+            color: var(--google-blue-dark);
+            font-size: 0.88rem;
+            font-weight: 700;
+            padding: 0.35rem 0.85rem;
+            border-radius: 8px;
+        }
+
+        /* FUENTE Y FECHA EN TEXTO PLANO (SIN ENLACES SALIENTES) */
+        .news-source-plain {
+            font-size: 0.94rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        /* TITULARES GRANDES Y CLAROS (22px - 24px) EN TEXTO PLANO */
+        .news-title {
+            font-family: 'Google Sans', 'Roboto', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            line-height: 1.42;
+            color: var(--text-main);
+        }
+
+        /* BLOQUE AMIGABLE: CONSEJO PRÁCTICO DEL INSTALADOR */
+        .installer-advice {
+            margin-top: auto;
+            background-color: var(--bg-advice);
+            border: 1px solid #c2dbff;
+            border-left: 5px solid var(--google-blue);
+            border-radius: 12px;
+            padding: 1.25rem 1.35rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .advice-header {
+            display: flex;
+            align-items: center;
+        }
+
+        .advice-badge {
+            font-family: 'Google Sans', 'Roboto', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--google-blue-dark);
+        }
+
+        .advice-text {
+            font-size: 1.02rem;
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        .advice-extra {
+            font-size: 0.94rem;
+            color: var(--text-secondary);
+            padding-top: 0.55rem;
+            border-top: 1px solid #d2e3fc;
+        }
+
+        .card-footer {
+            padding: 1.15rem 1.75rem 1.5rem;
+            border-top: 1px solid var(--border-card);
+            background-color: #fafbfc;
+            border-bottom-left-radius: var(--radius-card);
+            border-bottom-right-radius: var(--radius-card);
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .service-match-label {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .service-match-label strong {
+            color: var(--text-main);
+            font-weight: 700;
+        }
+
+        /* BOTONES GRANDES Y CÓMODOS DE PULSAR QUE LLEVAN AL SERVICIO REAL */
+        .read-more-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            width: 100%;
+            min-height: 54px;
+            padding: 0.8rem 1.25rem;
+            background-color: var(--google-blue);
+            color: #ffffff;
+            font-size: 1.02rem;
+            font-weight: 700;
+            border-radius: var(--radius-btn);
+            text-decoration: none;
+            text-align: center;
+            transition: background-color 0.15s ease;
+        }
+
+        .read-more-btn:hover {
+            background-color: var(--google-blue-hover);
+        }
+
+        .btn-arrow {
+            font-size: 1.2rem;
+            line-height: 1;
+        }
+
+        /* SECCIÓN DE AYUDA CERCANA AL FINAL */
+        .help-section {
+            max-width: 1200px;
+            margin: 0 auto 3rem;
+            padding: 0 1.5rem;
+        }
+
+        .help-box {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-card);
+            padding: 2rem 2.25rem;
+            box-shadow: var(--shadow-subtle);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.75rem;
+        }
+
+        .help-item h3 {
+            font-family: 'Google Sans', 'Roboto', sans-serif;
+            font-size: 1.2rem;
+            color: var(--google-blue-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .help-item p {
+            font-size: 1rem;
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* PIE DE PÁGINA LIMPIO CON BOTÓN DE CONTACTO DIRECTO */
+        footer {
+            background-color: var(--bg-surface);
+            border-top: 1px solid var(--border-card);
+            padding: 2.25rem 1.5rem;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.98rem;
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.15rem;
+        }
+
+        .footer-contact-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.55rem;
+            min-height: 52px;
+            padding: 0.75rem 1.75rem;
+            background-color: var(--google-blue);
+            color: #ffffff;
+            font-size: 1.02rem;
+            font-weight: 700;
+            border-radius: var(--radius-btn);
+            text-decoration: none;
+            transition: background-color 0.15s ease;
+        }
+
+        .footer-contact-btn:hover {
+            background-color: var(--google-blue-hover);
+        }
+
+        /* ADAPTABILIDAD A MÓVILES Y TABLETS (1 COLUMNA) */
+        @media (max-width: 900px) {
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .intro-card {
+                padding: 1.5rem;
+            }
+            .card-body {
+                padding: 1.4rem;
+            }
+            .card-footer {
+                padding: 1.1rem 1.4rem 1.4rem;
+            }
+            .search-box {
+                max-width: 100%;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="https://www.electricistavalencia.com/" class="brand-link" target="_top">
+                <div class="brand-logo" aria-hidden="true">⚡</div>
+                <div class="brand-titles">
+                    <span class="brand-name">Electricista<span>Valencia</span>.Com</span>
+                    <span class="brand-tagline">Actualidad y consejos prácticos para tu hogar en Valencia</span>
+                </div>
+            </a>
+
+            <div class="header-right">
+                <span class="update-pill">Actualizado el 30 de noviembre de 2026</span>
+                <a href="https://www.electricistavalencia.com/servicios" target="_top" class="secondary-header-btn">
+                    Ver todos los servicios
+                </a>
+                <a href="https://www.electricistavalencia.com/contacto-electricista" target="_top" class="primary-header-btn">
+                    Contactar con un instalador
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="intro-section">
+        <div class="intro-card">
+            <span class="intro-badge">Guía de Bienestar, Ahorro y Seguridad en Casa</span>
+            <h1>Actualidad eléctrica en Valencia y soluciones prácticas para tu tranquilidad</h1>
+            <p class="intro-lead">
+                Recopilamos las noticias más relevantes en <strong>Valencia y la Comunidad Valenciana</strong> sobre iluminación LED, ahorro energético, modernización de cuadros eléctricos, electrodomésticos, automatismos y mantenimiento del hogar, acompañadas de consejos sencillos y acceso directo al servicio que necesitas.
+            </p>
+        </div>
+    </section>
+
+    <section class="controls-bar" aria-label="Filtrar noticias por tema">
+        <div class="filter-buttons" role="tablist">
+            <button class="filter-btn active" data-filter="all" type="button">Todas las noticias (18)</button>
+            <button class="filter-btn" data-filter="led" type="button">💡 Iluminación LED y Ahorro</button>
+            <button class="filter-btn" data-filter="automatismos" type="button">⚙️ Cuadros, Clima y Potencia</button>
+            <button class="filter-btn" data-filter="incendio" type="button">🏡 Instalaciones y Cocina</button>
+            <button class="filter-btn" data-filter="cortocircuito" type="button">🔌 Enchufes e Interruptores</button>
+            <button class="filter-btn" data-filter="apagon" type="button">⚡ Urgencias y Suministro</button>
+            <button class="filter-btn" data-filter="averia" type="button">🛠️ Reparaciones y Averías</button>
+        </div>
+
+        <div class="search-box">
+            <input type="search" id="newsSearch" class="search-input" placeholder="🔍 Buscar tema, servicio o municipio..." aria-label="Buscar noticias">
+        </div>
+    </section>
+
+    <main class="main-content">
+        <div class="news-grid" id="newsGrid">
+            
+        <article class="news-card" data-category="apagon">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Urgencias y Suministro</span>
+                    <span class="news-source-plain" title="Publicado el 28 de noviembre de 2026">
+                        Fuente: El Periódico de Aquí · <time datetime="2026-11-28">28 nov 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    Cortes de luz en Valencia del 30 de noviembre al 4 de diciembre: municipios, calles y horarios
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 Ante un corte imprevisto de luz en casa o en tu negocio, contar con un instalador cercano en Valencia que acuda rápido te devuelve la normalidad sin complicaciones.</p>
+                    <p class="advice-extra">Consejo útil: Si se va la luz solo en tu vivienda, prueba a bajar todos los automáticos del cuadro y subirlos uno a uno despacio.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Electricista de Urgencias en Valencia</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios/urgencias" target="_top" class="read-more-btn">
+                    <span>Ver servicio: Urgencias Eléctricas</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="apagon">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Urgencias y Suministro</span>
+                    <span class="news-source-plain" title="Publicado el 27 de noviembre de 2026">
+                        Fuente: Las Provincias · <time datetime="2026-11-27">27 nov 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    Cortes de luz en Valencia del 28 de noviembre al 4 de diciembre: municipios, calles y horarios afectados
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 Cuando se va la luz en el barrio o salta el interruptor general, un cuadro bien protegido evita que la vuelta de la corriente dañe tu nevera o televisor.</p>
+                    <p class="advice-extra">Consejo útil: Si se va la luz solo en tu vivienda, prueba a bajar todos los automáticos del cuadro y subirlos uno a uno despacio.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Electricista de Urgencias en Valencia</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios/urgencias" target="_top" class="read-more-btn">
+                    <span>Ver servicio: Urgencias Eléctricas</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="general">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Servicios Eléctricos</span>
+                    <span class="news-source-plain" title="Publicado el 26 de noviembre de 2026">
+                        Fuente: boletinbien.com · <time datetime="2026-11-26">26 nov 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    Nueva línea eléctrica en Felanitx: autorización en Sa Curva
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 Cuidar la electricidad de casa con pequeñas mejoras preventivas es la forma más cómoda y económica de disfrutar de tu hogar con total tranquilidad.</p>
+                    <p class="advice-extra">Consejo útil: Una revisión visual preventiva de tu cuadro y enchufes principales te aporta tranquilidad para muchos años.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Catálogo Completo de Servicios Eléctricos</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios" target="_top" class="read-more-btn">
+                    <span>Ver todos nuestros servicios eléctricos</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="general">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Servicios Eléctricos</span>
+                    <span class="news-source-plain" title="Publicado el 26 de noviembre de 2026">
+                        Fuente: boletinbien.com · <time datetime="2026-11-26">26 nov 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    Begasa moderniza el centro transformador Dinan_2 en Lugo
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 Cuidar la electricidad de casa con pequeñas mejoras preventivas es la forma más cómoda y económica de disfrutar de tu hogar con total tranquilidad.</p>
+                    <p class="advice-extra">Consejo útil: Una revisión visual preventiva de tu cuadro y enchufes principales te aporta tranquilidad para muchos años.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Catálogo Completo de Servicios Eléctricos</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios" target="_top" class="read-more-btn">
+                    <span>Ver todos nuestros servicios eléctricos</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="incendio">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Instalaciones y Reformas</span>
+                    <span class="news-source-plain" title="Publicado el 26 de noviembre de 2026">
+                        Fuente: boletinbien.com · <time datetime="2026-11-26">26 nov 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    Luz verde a la reforma eléctrica en Salvaterra de Miño
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 Si tu vivienda o local tiene más de 20 años, revisar o poner al día la instalación eléctrica es la mejor inversión en confort, ahorro y tranquilidad para toda la familia.</p>
+                    <p class="advice-extra">Consejo útil: Etiquetar cada interruptor del cuadro de luces (Cocina, Salón, Enchufes, Clima) facilita muchísimo el uso diario.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Instalaciones Eléctricas, Reformas y Boletines</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios/instalaciones-electricas" target="_top" class="read-more-btn">
+                    <span>Ver servicio: Instalaciones y Reformas Eléctricas</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="averia">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Reparaciones y Averías</span>
+                    <span class="news-source-plain" title="Publicado el 25 de noviembre de 2026">
+                        Fuente: El Español · <time datetime="2026-11-25">25 nov 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    Susto en uno de los bares más conocidos de A Coruña: un incendio por un cortocircuito dura unos segundos
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 Igual que revisamos el coche o la caldera, un vistazo preventivo a las conexiones eléctricas evita averías inoportunas y mantiene todo funcionando como el primer día.</p>
+                    <p class="advice-extra">Consejo útil: Nunca fuerces un interruptor del cuadro que vuelve a bajar solo; llámanos y localizamos el motivo con total seguridad.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Reparaciones y Averías Eléctricas</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios/reparaciones-y-averias-electricas" target="_top" class="read-more-btn">
+                    <span>Ver servicio: Reparaciones y Averías Eléctricas</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="incendio">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Instalaciones y Reformas</span>
+                    <span class="news-source-plain" title="Publicado el 19 de noviembre de 2026">
+                        Fuente: boletinbien.com · <time datetime="2026-11-19">19 nov 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    Nueva instalación eléctrica en el polígono de Silvota
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 Una instalación eléctrica moderna y certificada revaloriza tu vivienda y te permite disfrutar de todos tus aparatos con total confianza.</p>
+                    <p class="advice-extra">Consejo útil: Etiquetar cada interruptor del cuadro de luces (Cocina, Salón, Enchufes, Clima) facilita muchísimo el uso diario.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Instalaciones Eléctricas, Reformas y Boletines</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios/instalaciones-electricas" target="_top" class="read-more-btn">
+                    <span>Ver servicio: Instalaciones y Reformas Eléctricas</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="averia">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Reparaciones y Averías</span>
+                    <span class="news-source-plain" title="Publicado el 17 de noviembre de 2026">
+                        Fuente: valencianoticias.com · <time datetime="2026-11-17">17 nov 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    Una avería eléctrica paraliza la alta velocidad Murcia-Alicante
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 Igual que revisamos el coche o la caldera, un vistazo preventivo a las conexiones eléctricas evita averías inoportunas y mantiene todo funcionando como el primer día.</p>
+                    <p class="advice-extra">Consejo útil: Nunca fuerces un interruptor del cuadro que vuelve a bajar solo; llámanos y localizamos el motivo con total seguridad.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Reparaciones y Averías Eléctricas</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios/reparaciones-y-averias-electricas" target="_top" class="read-more-btn">
+                    <span>Ver servicio: Reparaciones y Averías Eléctricas</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="incendio">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Electrodomésticos y Cocina</span>
+                    <span class="news-source-plain" title="Publicado el 3 de octubre de 2026">
+                        Fuente: Libertad Digital · <time datetime="2026-10-03">3 oct 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    Por qué no se debe dejar el paño colgado en la puerta del horno
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 Al instalar o renovar tu horno en la cocina, dejar su conexión eléctrica revisada por un profesional evita que salte la luz cuando estás cocinando.</p>
+                    <p class="advice-extra">Consejo útil: Asegúrate de que el enchufe del horno sea accesible y tenga su propio interruptor identificado en el cuadro.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Instalación y Conexión de Horno Eléctrico</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios/cambiar-horno" target="_top" class="read-more-btn">
+                    <span>Ver servicio: Instalación de Horno</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="led">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Iluminación LED y Ahorro</span>
+                    <span class="news-source-plain" title="Publicado el 25 de septiembre de 2026">
+                        Fuente: Valencia Plaza · <time datetime="2026-09-25">25 sep 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    Torrent refuerza la iluminación de la avenida al Vedat con 123 nuevas luminarias LED en las aceras
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 Pasarse a una iluminación LED moderna en la cocina, el hogar o el comercio ofrece una luz mucho más clara y confortable para la vista, ahorrando desde el primer recibo.</p>
+                    <p class="advice-extra">Consejo útil: La iluminación LED de tono cálido o neutro descansa mejor la vista y consume hasta un 80 % menos.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Iluminación LED, Cocina y Luces de Emergencia</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios/cambiar-luz-led-cocina" target="_top" class="read-more-btn">
+                    <span>Ver servicio: Iluminación LED y Luces de Emergencia</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="automatismos">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Cuadros y Automatismos</span>
+                    <span class="news-source-plain" title="Publicado el 24 de septiembre de 2026">
+                        Fuente: Las Provincias · <time datetime="2026-09-24">24 sep 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    Un incendio en un cuadro eléctrico en el sótano del Mercado central obliga a desalojarlo
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 En una sola mañana podemos actualizar tu cuadro eléctrico general para que sea más seguro, fácil de entender y esté preparado para tus necesidades actuales.</p>
+                    <p class="advice-extra">Consejo útil: Pulsa una vez al mes el botón &#x27;T&#x27; (Test) de tu diferencial para comprobar que el sistema de seguridad está activo.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Actualizar Cuadro Eléctrico General y Protecciones</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios/cuadro-electrico" target="_top" class="read-more-btn">
+                    <span>Ver servicio: Actualizar Cuadro Eléctrico</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="incendio">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Seguridad en la Cocina</span>
+                    <span class="news-source-plain" title="Publicado el 22 de septiembre de 2026">
+                        Fuente: OkDiario · <time datetime="2026-09-22">22 sep 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    La OCU insta a dejar de usar el truco con la vitrocerámica que se ha puesto de moda en España
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 Las placas vitrocerámicas y de inducción trabajan con mucha potencia; conectarlas con su cableado y enchufe específico de fuerza garantiza un uso seguro durante años.</p>
+                    <p class="advice-extra">Consejo útil: La vitrocerámica debe ir conectada a una toma de fuerza de 25A con cableado de sección adecuada.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Instalación de Vitrocerámica e Inducción</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios/cambiar-vitroceramica" target="_top" class="read-more-btn">
+                    <span>Ver servicio: Instalación de Vitrocerámica</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="automatismos">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Potencia y Boletines</span>
+                    <span class="news-source-plain" title="Publicado el 14 de septiembre de 2026">
+                        Fuente: que.es · <time datetime="2026-09-14">14 sep 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    Taller gratuito en València (también en línea) para pagar menos en la factura de la luz y el gas
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 Con los años añadimos nuevos equipos en casa; ajustar la potencia o poner al día el boletín eléctrico te permite encender varios electrodomésticos a la vez sin que salte la luz.</p>
+                    <p class="advice-extra">Consejo útil: Si te salta el automático al poner el horno y la lavadora a la vez, te asesoramos sobre si conviene separar circuitos o ampliar potencia.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Aumento de Potencia y Boletín Eléctrico</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios/aumentos-de-potencia" target="_top" class="read-more-btn">
+                    <span>Ver servicio: Aumentos de Potencia</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="automatismos">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Climatización y Ahorro</span>
+                    <span class="news-source-plain" title="Publicado el 1 de septiembre de 2026">
+                        Fuente: La Razón · <time datetime="2026-09-01">1 sep 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    La Generalitat señala a la portavoz de Compromís en Almussafes (Valencia) por ponerse aire acondicionado en el despacho del colegio que dirige
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 Para disfrutar del aire acondicionado sin que salte el cuadro de luces, es muy recomendable que el equipo cuente con su propio circuito independiente y protegido.</p>
+                    <p class="advice-extra">Consejo útil: Una temperatura suave de 24-25 ºC en verano mantiene el hogar fresco sin sobrecargar la línea eléctrica.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Instalación de Aire Acondicionado y Climatización</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios/aire-acondicionado" target="_top" class="read-more-btn">
+                    <span>Ver servicio: Instalar Aire Acondicionado</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="led">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Iluminación LED y Ahorro</span>
+                    <span class="news-source-plain" title="Publicado el 18 de agosto de 2026">
+                        Fuente: Comunica GVA · <time datetime="2026-08-18">18 ago 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    Metrovalencia sustituye cerca de 15.000 luminarias convencionales por tecnología led con el objetivo de conseguir un ahorro de medio millón de euros al año
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 Pasarse a una iluminación LED moderna en la cocina, el hogar o el comercio ofrece una luz mucho más clara y confortable para la vista, ahorrando desde el primer recibo.</p>
+                    <p class="advice-extra">Consejo útil: La iluminación LED de tono cálido o neutro descansa mejor la vista y consume hasta un 80 % menos.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Iluminación LED, Cocina y Luces de Emergencia</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios/cambiar-luz-led-cocina" target="_top" class="read-more-btn">
+                    <span>Ver servicio: Iluminación LED y Luces de Emergencia</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="automatismos">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Cuadros y Automatismos</span>
+                    <span class="news-source-plain" title="Publicado el 30 de julio de 2026">
+                        Fuente: El Cierre Digital · <time datetime="2026-07-30">30 jul 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    Incendio en el hotel Las Arenas de Valencia sorprende al comenzar en el cuadro eléctrico del parking
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 En una sola mañana podemos actualizar tu cuadro eléctrico general para que sea más seguro, fácil de entender y esté preparado para tus necesidades actuales.</p>
+                    <p class="advice-extra">Consejo útil: Pulsa una vez al mes el botón &#x27;T&#x27; (Test) de tu diferencial para comprobar que el sistema de seguridad está activo.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Actualizar Cuadro Eléctrico General y Protecciones</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios/cuadro-electrico" target="_top" class="read-more-btn">
+                    <span>Ver servicio: Actualizar Cuadro Eléctrico</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="incendio">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Electrodomésticos y Cocina</span>
+                    <span class="news-source-plain" title="Publicado el 24 de julio de 2026">
+                        Fuente: Gasteiz Hoy · <time datetime="2026-07-24">24 jul 2026</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    Evacuados una pareja y sus tres hijos por fuego en el horno de su cocina
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 Los hornos eléctricos necesitan una toma de corriente adecuada y una línea bien protegida en el cuadro para funcionar a pleno rendimiento con total tranquilidad.</p>
+                    <p class="advice-extra">Consejo útil: Asegúrate de que el enchufe del horno sea accesible y tenga su propio interruptor identificado en el cuadro.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Instalación y Conexión de Horno Eléctrico</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios/cambiar-horno" target="_top" class="read-more-btn">
+                    <span>Ver servicio: Instalación de Horno</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+
+        <article class="news-card" data-category="cortocircuito">
+            <div class="card-body">
+                <div class="card-meta">
+                    <span class="category-chip">Interruptores y Mecanismos</span>
+                    <span class="news-source-plain" title="Publicado el 27 de noviembre de 2018">
+                        Fuente: Idealista · <time datetime="2018-11-27">27 nov 2018</time>
+                    </span>
+                </div>
+
+                <h2 class="news-title">
+                    Pryconsa se vuelca con la vivienda inteligente: todas sus promociones se controlarán con domótica y por el móvil
+                </h2>
+
+                <div class="installer-advice" role="note" aria-label="Consejo práctico del instalador">
+                    <div class="advice-header">
+                        <span class="advice-badge">Consejo práctico del instalador</span>
+                    </div>
+                    <p class="advice-text">💡 Unos interruptores suaves y bien ajustados evitan falsos contactos y permiten controlar la iluminación de cada habitación con total fiabilidad.</p>
+                    <p class="advice-extra">Consejo útil: Los mecanismos modernos e interruptores temporizados ayudan a no dejar luces encendidas por descuido.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="service-match-label">
+                    Servicio recomendado: <strong>Cambiar Interruptores y Mecanismos</strong>
+                </div>
+                <a href="https://www.electricistavalencia.com/servicios/cambiar-interruptor" target="_top" class="read-more-btn">
+                    <span>Ver servicio: Cambiar Interruptores</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </article>
+        
+        </div>
+    </main>
+
+    <section class="help-section">
+        <div class="help-box">
+            <div class="help-item">
+                <h3>💡 Iluminación LED y ahorro diario</h3>
+                <p>Renovamos la iluminación de tu cocina, salón o comercio con tecnología LED de bajo consumo y luces de emergencia homologadas para que ahorres desde el primer día.</p>
+            </div>
+            <div class="help-item">
+                <h3>⚙️ Cuadros eléctricos modernos y seguros</h3>
+                <p>Actualizamos tu cuadro general de luces, separamos circuitos y revisamos tus enchufes e interruptores para que disfrutes de tu vivienda sin cortes ni sobresaltos.</p>
+            </div>
+            <div class="help-item">
+                <h3>🤝 Atención cercana en toda Valencia</h3>
+                <p>Consulta nuestro <a href="https://www.electricistavalencia.com/servicios" target="_top" style="color: var(--google-blue); font-weight: 700;">catálogo completo de servicios eléctricos</a> o revisa <a href="https://www.electricistavalencia.com/Barrios" target="_top" style="color: var(--google-blue); font-weight: 700;">todos los barrios donde trabajamos</a>.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-inner">
+            <p><strong>ElectricistaValencia.Com</strong> · Tu instalador electricista autorizado de confianza en Valencia y Comunidad Valenciana.</p>
+            <a href="https://www.electricistavalencia.com/contacto-electricista" target="_top" class="footer-contact-btn">
+                📞 Contactar ahora con ElectricistaValencia.Com →
+            </a>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const searchInput = document.getElementById('newsSearch');
+            const cards = document.querySelectorAll('.news-card');
+
+            let activeFilter = 'all';
+
+            function applyFilters() {
+                const query = (searchInput.value || '').trim().toLowerCase();
+                cards.forEach(card => {
+                    const category = card.getAttribute('data-category') || '';
+                    const text = card.innerText.toLowerCase();
+                    const matchesCategory = (activeFilter === 'all') || (category === activeFilter);
+                    const matchesSearch = !query || text.includes(query);
+                    card.style.display = (matchesCategory && matchesSearch) ? 'flex' : 'none';
+                });
+            }
+
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterButtons.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    activeFilter = btn.getAttribute('data-filter') || 'all';
+                    applyFilters();
+                });
+            });
+
+            if (searchInput) {
+                searchInput.addEventListener('input', applyFilters);
+            }
+        })();
+    </script>
+</body>
+</html>

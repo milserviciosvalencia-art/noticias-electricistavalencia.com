@@ -1,0 +1,42 @@
+name: Actualizar Noticias Eléctricas Valencia
+
+on:
+  schedule:
+    # 07:00 UTC equivale a las 08:00 AM en España (horario de invierno CET, UTC+1).
+    # Nota: En horario de verano (CEST, UTC+2) corresponde a '0 6 * * *'.
+    - cron: '0 7 * * *'
+  workflow_dispatch: # Permite ejecución manual desde la pestaña Actions de GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar-portal:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ejecutar script de actualización de noticias y generar index.html
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python actualizar_noticias.py
+
+      - name: Hacer Commit y Push del index.html actualizado
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add index.html
+          if git diff --staged --quiet; then
+            echo "No hay cambios en index.html para confirmar."
+          else
+            git commit -m "⚡ Actualización automática de noticias preventivas ($(date +'%Y-%m-%d'))"
+            git push
+          fi

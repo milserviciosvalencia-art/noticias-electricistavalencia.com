@@ -1,6 +1,6 @@
 {
-  "actualizado": "5 de diciembre de 2026",
-  "actualizado_iso": "2026-12-05T17:14:05.900202+01:00",
+  "actualizado": "6 de diciembre de 2026",
+  "actualizado_iso": "2026-12-06T17:15:05.771727+01:00",
   "total": 18,
   "urls": {
     "inicio": "https://www.electricistavalencia.com/",
@@ -86,11 +86,11 @@
     },
     {
       "id": "noticia-06",
-      "titulo": "Interrumpida la alta velocidad entre Murcia y Alicante por una avería eléctrica",
-      "fecha": "16 nov 2026",
-      "fecha_larga": "16 de noviembre de 2026",
-      "fecha_iso": "2026-11-16",
-      "medio": "La Verdad",
+      "titulo": "Árbol cae sobre cables eléctricos y provoca un cortocircuito en el barrio Bibosi",
+      "fecha": "25 nov 2026",
+      "fecha_larga": "25 de noviembre de 2026",
+      "fecha_iso": "2026-11-25",
+      "medio": "Red Uno",
       "categoria_clave": "averia",
       "categoria": "Reparaciones y Averías",
       "consejo": "💡 Igual que revisamos el coche o la caldera, un vistazo preventivo a las conexiones eléctricas evita averías inoportunas y mantiene todo funcionando como el primer día.",
@@ -101,14 +101,14 @@
     },
     {
       "id": "noticia-07",
-      "titulo": "Una avería eléctrica ya solucionada provoca problemas en varias líneas de Metrovalencia",
-      "fecha": "4 nov 2026",
-      "fecha_larga": "4 de noviembre de 2026",
-      "fecha_iso": "2026-11-04",
-      "medio": "Valencia Plaza",
+      "titulo": "Interrumpida la alta velocidad entre Murcia y Alicante por una avería eléctrica",
+      "fecha": "16 nov 2026",
+      "fecha_larga": "16 de noviembre de 2026",
+      "fecha_iso": "2026-11-16",
+      "medio": "La Verdad",
       "categoria_clave": "averia",
       "categoria": "Reparaciones y Averías",
-      "consejo": "💡 Si notas que alguna luz parpadea o que un interruptor del cuadro baja de vez en cuando, revisarlo a tiempo con un instalador de confianza lo soluciona de forma sencilla y definitiva.",
+      "consejo": "💡 Igual que revisamos el coche o la caldera, un vistazo preventivo a las conexiones eléctricas evita averías inoportunas y mantiene todo funcionando como el primer día.",
       "recomendacion": "Consejo útil: Nunca fuerces un interruptor del cuadro que vuelve a bajar solo; llámanos y localizamos el motivo con total seguridad.",
       "servicio_nombre": "Reparaciones y Averías Eléctricas",
       "texto_boton": "Ver servicio: Reparaciones y Averías Eléctricas",
@@ -251,21 +251,6 @@
     },
     {
       "id": "noticia-17",
-      "titulo": "Kömmerling potencia en Veteco la domótica de serie en sus ventanas",
-      "fecha": "19 nov 2024",
-      "fecha_larga": "19 de noviembre de 2024",
-      "fecha_iso": "2024-11-19",
-      "medio": "Interempresas Media",
-      "categoria_clave": "cortocircuito",
-      "categoria": "Interruptores y Mecanismos",
-      "consejo": "💡 Unos interruptores suaves y bien ajustados evitan falsos contactos y permiten controlar la iluminación de cada habitación con total fiabilidad.",
-      "recomendacion": "Consejo útil: Los mecanismos modernos e interruptores temporizados ayudan a no dejar luces encendidas por descuido.",
-      "servicio_nombre": "Cambiar Interruptores y Mecanismos",
-      "texto_boton": "Ver servicio: Cambiar Interruptores",
-      "url_servicio": "https://www.electricistavalencia.com/servicios/cambiar-interruptor"
-    },
-    {
-      "id": "noticia-18",
       "titulo": "Valencia introducirá telegestión en 4.000 puntos de luz y sustituirá 11.000 farolas por tecnología LED",
       "fecha": "30 sep 2019",
       "fecha_larga": "30 de septiembre de 2019",
@@ -278,6 +263,21 @@
       "servicio_nombre": "Instalar Lámparas y Puntos de Luz",
       "texto_boton": "Ver servicio: Instalar Lámparas",
       "url_servicio": "https://www.electricistavalencia.com/servicios/cambiar-lampara"
+    },
+    {
+      "id": "noticia-18",
+      "titulo": "Pryconsa se vuelca con la vivienda inteligente: todas sus promociones se controlarán con domótica y por el móvil",
+      "fecha": "27 nov 2018",
+      "fecha_larga": "27 de noviembre de 2018",
+      "fecha_iso": "2018-11-27",
+      "medio": "Idealista",
+      "categoria_clave": "cortocircuito",
+      "categoria": "Interruptores y Mecanismos",
+      "consejo": "💡 Unos interruptores suaves y bien ajustados evitan falsos contactos y permiten controlar la iluminación de cada habitación con total fiabilidad.",
+      "recomendacion": "Consejo útil: Los mecanismos modernos e interruptores temporizados ayudan a no dejar luces encendidas por descuido.",
+      "servicio_nombre": "Cambiar Interruptores y Mecanismos",
+      "texto_boton": "Ver servicio: Cambiar Interruptores",
+      "url_servicio": "https://www.electricistavalencia.com/servicios/cambiar-interruptor"
     }
   ]
 }

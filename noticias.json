@@ -1,6 +1,6 @@
 {
-  "actualizado": "8 de diciembre de 2026",
-  "actualizado_iso": "2026-12-08T20:25:17.941859+01:00",
+  "actualizado": "9 de diciembre de 2026",
+  "actualizado_iso": "2026-12-09T23:14:00.566507+01:00",
   "total": 18,
   "urls": {
     "inicio": "https://www.electricistavalencia.com/",
@@ -11,21 +11,81 @@
   "noticias": [
     {
       "id": "noticia-01",
-      "titulo": "Utiel (Valencia) bombea agua potable con un parque solar de 150 kW junto al pozo de El Mustiguillo, un proyecto de Red Eléctrica",
-      "fecha": "7 dic 2026",
-      "fecha_larga": "7 de diciembre de 2026",
-      "fecha_iso": "2026-12-07",
-      "medio": "ECOticias.com",
+      "titulo": "Restablecida la circulación de la línea 2 de Metrovalencia tras la reparación del cableado",
+      "fecha": "9 dic 2026",
+      "fecha_larga": "9 de diciembre de 2026",
+      "fecha_iso": "2026-12-09",
+      "medio": "Valencia Plaza",
+      "categoria_clave": "incendio",
+      "categoria": "Instalaciones y Reformas",
+      "consejo": "💡 Si tu vivienda o local tiene más de 20 años, revisar o poner al día la instalación eléctrica es la mejor inversión en confort, ahorro y tranquilidad para toda la familia.",
+      "recomendacion": "Consejo útil: Etiquetar cada interruptor del cuadro de luces (Cocina, Salón, Enchufes, Clima) facilita muchísimo el uso diario.",
+      "servicio_nombre": "Instalaciones Eléctricas, Reformas y Boletines",
+      "texto_boton": "Ver servicio: Instalaciones y Reformas Eléctricas",
+      "url_servicio": "https://www.electricistavalencia.com/servicios/instalaciones-electricas"
+    },
+    {
+      "id": "noticia-02",
+      "titulo": "Caos en Metrovalencia por una avería eléctrica: los viajeros de la Línea 2, obligados a hacer transbordo",
+      "fecha": "9 dic 2026",
+      "fecha_larga": "9 de diciembre de 2026",
+      "fecha_iso": "2026-12-09",
+      "medio": "7TeleValencia",
+      "categoria_clave": "averia",
+      "categoria": "Reparaciones y Averías",
+      "consejo": "💡 Si notas que alguna luz parpadea o que un interruptor del cuadro baja de vez en cuando, revisarlo a tiempo con un instalador de confianza lo soluciona de forma sencilla y definitiva.",
+      "recomendacion": "Consejo útil: Nunca fuerces un interruptor del cuadro que vuelve a bajar solo; llámanos y localizamos el motivo con total seguridad.",
+      "servicio_nombre": "Reparaciones y Averías Eléctricas",
+      "texto_boton": "Ver servicio: Reparaciones y Averías Eléctricas",
+      "url_servicio": "https://www.electricistavalencia.com/servicios/reparaciones-y-averias-electricas"
+    },
+    {
+      "id": "noticia-03",
+      "titulo": "Una avería eléctrica corta un tramo de la línea 2 de Metrovalencia",
+      "fecha": "9 dic 2026",
+      "fecha_larga": "9 de diciembre de 2026",
+      "fecha_iso": "2026-12-09",
+      "medio": "La Razón",
+      "categoria_clave": "averia",
+      "categoria": "Reparaciones y Averías",
+      "consejo": "💡 Si notas que alguna luz parpadea o que un interruptor del cuadro baja de vez en cuando, revisarlo a tiempo con un instalador de confianza lo soluciona de forma sencilla y definitiva.",
+      "recomendacion": "Consejo útil: Nunca fuerces un interruptor del cuadro que vuelve a bajar solo; llámanos y localizamos el motivo con total seguridad.",
+      "servicio_nombre": "Reparaciones y Averías Eléctricas",
+      "texto_boton": "Ver servicio: Reparaciones y Averías Eléctricas",
+      "url_servicio": "https://www.electricistavalencia.com/servicios/reparaciones-y-averias-electricas"
+    },
+    {
+      "id": "noticia-04",
+      "titulo": "Más potencia eléctrica para el túnel de Deva en Gijón",
+      "fecha": "9 dic 2026",
+      "fecha_larga": "9 de diciembre de 2026",
+      "fecha_iso": "2026-12-09",
+      "medio": "boletinbien.com",
       "categoria_clave": "general",
       "categoria": "Servicios Eléctricos",
-      "consejo": "💡 Contar con un electricista autorizado de confianza en Valencia te permite resolver cualquier consulta, mejora o revisión en tu hogar con trato cercano y presupuesto claro.",
+      "consejo": "💡 Cuidar la electricidad de casa con pequeñas mejoras preventivas es la forma más cómoda y económica de disfrutar de tu hogar con total tranquilidad.",
       "recomendacion": "Consejo útil: Una revisión visual preventiva de tu cuadro y enchufes principales te aporta tranquilidad para muchos años.",
       "servicio_nombre": "Catálogo Completo de Servicios Eléctricos",
       "texto_boton": "Ver todos nuestros servicios eléctricos",
       "url_servicio": "https://www.electricistavalencia.com/servicios"
     },
     {
-      "id": "noticia-02",
+      "id": "noticia-05",
+      "titulo": "O Barco de Valdeorras: una nueva instalación eléctrica",
+      "fecha": "9 dic 2026",
+      "fecha_larga": "9 de diciembre de 2026",
+      "fecha_iso": "2026-12-09",
+      "medio": "boletinbien.com",
+      "categoria_clave": "incendio",
+      "categoria": "Instalaciones y Reformas",
+      "consejo": "💡 Si tu vivienda o local tiene más de 20 años, revisar o poner al día la instalación eléctrica es la mejor inversión en confort, ahorro y tranquilidad para toda la familia.",
+      "recomendacion": "Consejo útil: Etiquetar cada interruptor del cuadro de luces (Cocina, Salón, Enchufes, Clima) facilita muchísimo el uso diario.",
+      "servicio_nombre": "Instalaciones Eléctricas, Reformas y Boletines",
+      "texto_boton": "Ver servicio: Instalaciones y Reformas Eléctricas",
+      "url_servicio": "https://www.electricistavalencia.com/servicios/instalaciones-electricas"
+    },
+    {
+      "id": "noticia-06",
       "titulo": "Cortes de luz en la provincia de Valencia del 7 al 11 de diciembre: calles y horarios por municipios",
       "fecha": "7 dic 2026",
       "fecha_larga": "7 de diciembre de 2026",
@@ -40,7 +100,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/urgencias"
     },
     {
-      "id": "noticia-03",
+      "id": "noticia-07",
       "titulo": "Cortes de luz en Valencia del 5 al 11 de diciembre: municipios, calles y horarios afectados",
       "fecha": "4 dic 2026",
       "fecha_larga": "4 de diciembre de 2026",
@@ -55,7 +115,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/urgencias"
     },
     {
-      "id": "noticia-04",
+      "id": "noticia-08",
       "titulo": "Expropiaciones eléctricas en Muras y Ourol: citas en febrero",
       "fecha": "3 dic 2026",
       "fecha_larga": "3 de diciembre de 2026",
@@ -70,22 +130,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios"
     },
     {
-      "id": "noticia-05",
-      "titulo": "Un cortocircuito, posible causa del incendio de Valencia",
-      "fecha": "2 dic 2026",
-      "fecha_larga": "2 de diciembre de 2026",
-      "fecha_iso": "2026-12-02",
-      "medio": "CdeComunicacion.es",
-      "categoria_clave": "averia",
-      "categoria": "Reparaciones y Averías",
-      "consejo": "💡 Igual que revisamos el coche o la caldera, un vistazo preventivo a las conexiones eléctricas evita averías inoportunas y mantiene todo funcionando como el primer día.",
-      "recomendacion": "Consejo útil: Nunca fuerces un interruptor del cuadro que vuelve a bajar solo; llámanos y localizamos el motivo con total seguridad.",
-      "servicio_nombre": "Reparaciones y Averías Eléctricas",
-      "texto_boton": "Ver servicio: Reparaciones y Averías Eléctricas",
-      "url_servicio": "https://www.electricistavalencia.com/servicios/reparaciones-y-averias-electricas"
-    },
-    {
-      "id": "noticia-06",
+      "id": "noticia-09",
       "titulo": "Danny, experto energético: \"Para pagar hasta 678 € menos por la calefacción hay que usar el aire acondicionado, no el radiador\"",
       "fecha": "25 nov 2026",
       "fecha_larga": "25 de noviembre de 2026",
@@ -100,37 +145,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/aire-acondicionado"
     },
     {
-      "id": "noticia-07",
-      "titulo": "Nueva instalación eléctrica en el polígono de Silvota",
-      "fecha": "19 nov 2026",
-      "fecha_larga": "19 de noviembre de 2026",
-      "fecha_iso": "2026-11-19",
-      "medio": "boletinbien.com",
-      "categoria_clave": "incendio",
-      "categoria": "Instalaciones y Reformas",
-      "consejo": "💡 Una instalación eléctrica moderna y certificada revaloriza tu vivienda y te permite disfrutar de todos tus aparatos con total confianza.",
-      "recomendacion": "Consejo útil: Etiquetar cada interruptor del cuadro de luces (Cocina, Salón, Enchufes, Clima) facilita muchísimo el uso diario.",
-      "servicio_nombre": "Instalaciones Eléctricas, Reformas y Boletines",
-      "texto_boton": "Ver servicio: Instalaciones y Reformas Eléctricas",
-      "url_servicio": "https://www.electricistavalencia.com/servicios/instalaciones-electricas"
-    },
-    {
-      "id": "noticia-08",
-      "titulo": "Interrumpida la alta velocidad entre Murcia y Alicante por una avería eléctrica",
-      "fecha": "16 nov 2026",
-      "fecha_larga": "16 de noviembre de 2026",
-      "fecha_iso": "2026-11-16",
-      "medio": "La Verdad",
-      "categoria_clave": "averia",
-      "categoria": "Reparaciones y Averías",
-      "consejo": "💡 Igual que revisamos el coche o la caldera, un vistazo preventivo a las conexiones eléctricas evita averías inoportunas y mantiene todo funcionando como el primer día.",
-      "recomendacion": "Consejo útil: Nunca fuerces un interruptor del cuadro que vuelve a bajar solo; llámanos y localizamos el motivo con total seguridad.",
-      "servicio_nombre": "Reparaciones y Averías Eléctricas",
-      "texto_boton": "Ver servicio: Reparaciones y Averías Eléctricas",
-      "url_servicio": "https://www.electricistavalencia.com/servicios/reparaciones-y-averias-electricas"
-    },
-    {
-      "id": "noticia-09",
+      "id": "noticia-10",
       "titulo": "Torrent destina cerca de 680.000 euros a renovar el alumbrado en calles, polígonos y El Vedat",
       "fecha": "10 nov 2026",
       "fecha_larga": "10 de noviembre de 2026",
@@ -145,7 +160,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/cambiar-luz-led-cocina"
     },
     {
-      "id": "noticia-10",
+      "id": "noticia-11",
       "titulo": "El cambio de hora puede subir el precio de tu factura de la luz: \"Cada vez que abres el frigorífico, el consumo se dispara\"",
       "fecha": "26 oct 2026",
       "fecha_larga": "26 de octubre de 2026",
@@ -160,7 +175,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/aumentos-de-potencia"
     },
     {
-      "id": "noticia-11",
+      "id": "noticia-12",
       "titulo": "Plan Renove de Aire Acondicionado 2026: guía para beneficiarte de las ayudas",
       "fecha": "7 oct 2026",
       "fecha_larga": "7 de octubre de 2026",
@@ -175,7 +190,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/aire-acondicionado"
     },
     {
-      "id": "noticia-12",
+      "id": "noticia-13",
       "titulo": "Un incendio en un cuadro eléctrico en el sótano del Mercado central obliga a desalojarlo",
       "fecha": "24 sep 2026",
       "fecha_larga": "24 de septiembre de 2026",
@@ -188,21 +203,6 @@
       "servicio_nombre": "Actualizar Cuadro Eléctrico General y Protecciones",
       "texto_boton": "Ver servicio: Actualizar Cuadro Eléctrico",
       "url_servicio": "https://www.electricistavalencia.com/servicios/cuadro-electrico"
-    },
-    {
-      "id": "noticia-13",
-      "titulo": "Un incendio en el sótano obliga a desalojar el Mercado Central de Valencia",
-      "fecha": "24 sep 2026",
-      "fecha_larga": "24 de septiembre de 2026",
-      "fecha_iso": "2026-09-24",
-      "medio": "La 8 Mediterráneo",
-      "categoria_clave": "incendio",
-      "categoria": "Instalaciones y Reformas",
-      "consejo": "💡 Si tu vivienda o local tiene más de 20 años, revisar o poner al día la instalación eléctrica es la mejor inversión en confort, ahorro y tranquilidad para toda la familia.",
-      "recomendacion": "Consejo útil: Etiquetar cada interruptor del cuadro de luces (Cocina, Salón, Enchufes, Clima) facilita muchísimo el uso diario.",
-      "servicio_nombre": "Instalaciones Eléctricas, Reformas y Boletines",
-      "texto_boton": "Ver servicio: Instalaciones y Reformas Eléctricas",
-      "url_servicio": "https://www.electricistavalencia.com/servicios/instalaciones-electricas"
     },
     {
       "id": "noticia-14",

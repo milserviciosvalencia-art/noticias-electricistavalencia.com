@@ -1,6 +1,6 @@
 {
-  "actualizado": "9 de diciembre de 2026",
-  "actualizado_iso": "2026-12-09T23:14:00.566507+01:00",
+  "actualizado": "11 de diciembre de 2026",
+  "actualizado_iso": "2026-12-11T00:53:18.953933+01:00",
   "total": 18,
   "urls": {
     "inicio": "https://www.electricistavalencia.com/",
@@ -11,6 +11,36 @@
   "noticias": [
     {
       "id": "noticia-01",
+      "titulo": "Aviso de pago por expropiación eléctrica en O Pereiro de Aguiar",
+      "fecha": "10 dic 2026",
+      "fecha_larga": "10 de diciembre de 2026",
+      "fecha_iso": "2026-12-10",
+      "medio": "boletinbien.com",
+      "categoria_clave": "general",
+      "categoria": "Servicios Eléctricos",
+      "consejo": "💡 Cuidar la electricidad de casa con pequeñas mejoras preventivas es la forma más cómoda y económica de disfrutar de tu hogar con total tranquilidad.",
+      "recomendacion": "Consejo útil: Una revisión visual preventiva de tu cuadro y enchufes principales te aporta tranquilidad para muchos años.",
+      "servicio_nombre": "Catálogo Completo de Servicios Eléctricos",
+      "texto_boton": "Ver todos nuestros servicios eléctricos",
+      "url_servicio": "https://www.electricistavalencia.com/servicios"
+    },
+    {
+      "id": "noticia-02",
+      "titulo": "Consignado el justiprecio por la línea eléctrica en O Saviñao",
+      "fecha": "10 dic 2026",
+      "fecha_larga": "10 de diciembre de 2026",
+      "fecha_iso": "2026-12-10",
+      "medio": "boletinbien.com",
+      "categoria_clave": "general",
+      "categoria": "Servicios Eléctricos",
+      "consejo": "💡 Contar con un electricista autorizado de confianza en Valencia te permite resolver cualquier consulta, mejora o revisión en tu hogar con trato cercano y presupuesto claro.",
+      "recomendacion": "Consejo útil: Una revisión visual preventiva de tu cuadro y enchufes principales te aporta tranquilidad para muchos años.",
+      "servicio_nombre": "Catálogo Completo de Servicios Eléctricos",
+      "texto_boton": "Ver todos nuestros servicios eléctricos",
+      "url_servicio": "https://www.electricistavalencia.com/servicios"
+    },
+    {
+      "id": "noticia-03",
       "titulo": "Restablecida la circulación de la línea 2 de Metrovalencia tras la reparación del cableado",
       "fecha": "9 dic 2026",
       "fecha_larga": "9 de diciembre de 2026",
@@ -25,22 +55,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/instalaciones-electricas"
     },
     {
-      "id": "noticia-02",
-      "titulo": "Caos en Metrovalencia por una avería eléctrica: los viajeros de la Línea 2, obligados a hacer transbordo",
-      "fecha": "9 dic 2026",
-      "fecha_larga": "9 de diciembre de 2026",
-      "fecha_iso": "2026-12-09",
-      "medio": "7TeleValencia",
-      "categoria_clave": "averia",
-      "categoria": "Reparaciones y Averías",
-      "consejo": "💡 Si notas que alguna luz parpadea o que un interruptor del cuadro baja de vez en cuando, revisarlo a tiempo con un instalador de confianza lo soluciona de forma sencilla y definitiva.",
-      "recomendacion": "Consejo útil: Nunca fuerces un interruptor del cuadro que vuelve a bajar solo; llámanos y localizamos el motivo con total seguridad.",
-      "servicio_nombre": "Reparaciones y Averías Eléctricas",
-      "texto_boton": "Ver servicio: Reparaciones y Averías Eléctricas",
-      "url_servicio": "https://www.electricistavalencia.com/servicios/reparaciones-y-averias-electricas"
-    },
-    {
-      "id": "noticia-03",
+      "id": "noticia-04",
       "titulo": "Una avería eléctrica corta un tramo de la línea 2 de Metrovalencia",
       "fecha": "9 dic 2026",
       "fecha_larga": "9 de diciembre de 2026",
@@ -55,22 +70,22 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/reparaciones-y-averias-electricas"
     },
     {
-      "id": "noticia-04",
-      "titulo": "Más potencia eléctrica para el túnel de Deva en Gijón",
+      "id": "noticia-05",
+      "titulo": "Una avería eléctrica obliga a cortar un tramo de la línea 2 de Metrovalencia",
       "fecha": "9 dic 2026",
       "fecha_larga": "9 de diciembre de 2026",
       "fecha_iso": "2026-12-09",
-      "medio": "boletinbien.com",
-      "categoria_clave": "general",
-      "categoria": "Servicios Eléctricos",
-      "consejo": "💡 Cuidar la electricidad de casa con pequeñas mejoras preventivas es la forma más cómoda y económica de disfrutar de tu hogar con total tranquilidad.",
-      "recomendacion": "Consejo útil: Una revisión visual preventiva de tu cuadro y enchufes principales te aporta tranquilidad para muchos años.",
-      "servicio_nombre": "Catálogo Completo de Servicios Eléctricos",
-      "texto_boton": "Ver todos nuestros servicios eléctricos",
-      "url_servicio": "https://www.electricistavalencia.com/servicios"
+      "medio": "Levante-EMV",
+      "categoria_clave": "averia",
+      "categoria": "Reparaciones y Averías",
+      "consejo": "💡 Si notas que alguna luz parpadea o que un interruptor del cuadro baja de vez en cuando, revisarlo a tiempo con un instalador de confianza lo soluciona de forma sencilla y definitiva.",
+      "recomendacion": "Consejo útil: Nunca fuerces un interruptor del cuadro que vuelve a bajar solo; llámanos y localizamos el motivo con total seguridad.",
+      "servicio_nombre": "Reparaciones y Averías Eléctricas",
+      "texto_boton": "Ver servicio: Reparaciones y Averías Eléctricas",
+      "url_servicio": "https://www.electricistavalencia.com/servicios/reparaciones-y-averias-electricas"
     },
     {
-      "id": "noticia-05",
+      "id": "noticia-06",
       "titulo": "O Barco de Valdeorras: una nueva instalación eléctrica",
       "fecha": "9 dic 2026",
       "fecha_larga": "9 de diciembre de 2026",
@@ -83,21 +98,6 @@
       "servicio_nombre": "Instalaciones Eléctricas, Reformas y Boletines",
       "texto_boton": "Ver servicio: Instalaciones y Reformas Eléctricas",
       "url_servicio": "https://www.electricistavalencia.com/servicios/instalaciones-electricas"
-    },
-    {
-      "id": "noticia-06",
-      "titulo": "Cortes de luz en la provincia de Valencia del 7 al 11 de diciembre: calles y horarios por municipios",
-      "fecha": "7 dic 2026",
-      "fecha_larga": "7 de diciembre de 2026",
-      "fecha_iso": "2026-12-07",
-      "medio": "El Periódico de Aquí",
-      "categoria_clave": "apagon",
-      "categoria": "Urgencias y Suministro",
-      "consejo": "💡 Cuando se va la luz en el barrio o salta el interruptor general, un cuadro bien protegido evita que la vuelta de la corriente dañe tu nevera o televisor.",
-      "recomendacion": "Consejo útil: Si se va la luz solo en tu vivienda, prueba a bajar todos los automáticos del cuadro y subirlos uno a uno despacio.",
-      "servicio_nombre": "Electricista de Urgencias en Valencia",
-      "texto_boton": "Ver servicio: Urgencias Eléctricas",
-      "url_servicio": "https://www.electricistavalencia.com/servicios/urgencias"
     },
     {
       "id": "noticia-07",
@@ -116,18 +116,18 @@
     },
     {
       "id": "noticia-08",
-      "titulo": "Expropiaciones eléctricas en Muras y Ourol: citas en febrero",
-      "fecha": "3 dic 2026",
-      "fecha_larga": "3 de diciembre de 2026",
-      "fecha_iso": "2026-12-03",
-      "medio": "boletinbien.com",
-      "categoria_clave": "general",
-      "categoria": "Servicios Eléctricos",
-      "consejo": "💡 Contar con un electricista autorizado de confianza en Valencia te permite resolver cualquier consulta, mejora o revisión en tu hogar con trato cercano y presupuesto claro.",
-      "recomendacion": "Consejo útil: Una revisión visual preventiva de tu cuadro y enchufes principales te aporta tranquilidad para muchos años.",
-      "servicio_nombre": "Catálogo Completo de Servicios Eléctricos",
-      "texto_boton": "Ver todos nuestros servicios eléctricos",
-      "url_servicio": "https://www.electricistavalencia.com/servicios"
+      "titulo": "Estos son los municipios valencianos con cortes de luz del 28 de noviembre al 4 de diciembre: Benetússer, Paiporta y Bellreguard entre los afectados",
+      "fecha": "27 nov 2026",
+      "fecha_larga": "27 de noviembre de 2026",
+      "fecha_iso": "2026-11-27",
+      "medio": "Noticias de la Comunidad Valenciana",
+      "categoria_clave": "apagon",
+      "categoria": "Urgencias y Suministro",
+      "consejo": "💡 Cuando se va la luz en el barrio o salta el interruptor general, un cuadro bien protegido evita que la vuelta de la corriente dañe tu nevera o televisor.",
+      "recomendacion": "Consejo útil: Si se va la luz solo en tu vivienda, prueba a bajar todos los automáticos del cuadro y subirlos uno a uno despacio.",
+      "servicio_nombre": "Electricista de Urgencias en Valencia",
+      "texto_boton": "Ver servicio: Urgencias Eléctricas",
+      "url_servicio": "https://www.electricistavalencia.com/servicios/urgencias"
     },
     {
       "id": "noticia-09",
@@ -146,21 +146,6 @@
     },
     {
       "id": "noticia-10",
-      "titulo": "Torrent destina cerca de 680.000 euros a renovar el alumbrado en calles, polígonos y El Vedat",
-      "fecha": "10 nov 2026",
-      "fecha_larga": "10 de noviembre de 2026",
-      "fecha_iso": "2026-11-10",
-      "medio": "Actualidad Valencia",
-      "categoria_clave": "led",
-      "categoria": "Iluminación LED y Ahorro",
-      "consejo": "💡 Pasarse a una iluminación LED moderna en la cocina, el hogar o el comercio ofrece una luz mucho más clara y confortable para la vista, ahorrando desde el primer recibo.",
-      "recomendacion": "Consejo útil: La iluminación LED de tono cálido o neutro descansa mejor la vista y consume hasta un 80 % menos.",
-      "servicio_nombre": "Iluminación LED, Cocina y Luces de Emergencia",
-      "texto_boton": "Ver servicio: Iluminación LED y Luces de Emergencia",
-      "url_servicio": "https://www.electricistavalencia.com/servicios/cambiar-luz-led-cocina"
-    },
-    {
-      "id": "noticia-11",
       "titulo": "El cambio de hora puede subir el precio de tu factura de la luz: \"Cada vez que abres el frigorífico, el consumo se dispara\"",
       "fecha": "26 oct 2026",
       "fecha_larga": "26 de octubre de 2026",
@@ -175,7 +160,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/aumentos-de-potencia"
     },
     {
-      "id": "noticia-12",
+      "id": "noticia-11",
       "titulo": "Plan Renove de Aire Acondicionado 2026: guía para beneficiarte de las ayudas",
       "fecha": "7 oct 2026",
       "fecha_larga": "7 de octubre de 2026",
@@ -190,7 +175,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/aire-acondicionado"
     },
     {
-      "id": "noticia-13",
+      "id": "noticia-12",
       "titulo": "Un incendio en un cuadro eléctrico en el sótano del Mercado central obliga a desalojarlo",
       "fecha": "24 sep 2026",
       "fecha_larga": "24 de septiembre de 2026",
@@ -203,6 +188,21 @@
       "servicio_nombre": "Actualizar Cuadro Eléctrico General y Protecciones",
       "texto_boton": "Ver servicio: Actualizar Cuadro Eléctrico",
       "url_servicio": "https://www.electricistavalencia.com/servicios/cuadro-electrico"
+    },
+    {
+      "id": "noticia-13",
+      "titulo": "Valencia aprueba tres proyectos de renovación del alumbrado público en barrios y pedanías por 3,57 millones",
+      "fecha": "22 sep 2026",
+      "fecha_larga": "22 de septiembre de 2026",
+      "fecha_iso": "2026-09-22",
+      "medio": "eseficiencia",
+      "categoria_clave": "led",
+      "categoria": "Iluminación LED y Ahorro",
+      "consejo": "💡 Además del ahorro diario de las luces LED, contar con una luz de emergencia bien situada aporta muchísima tranquilidad ante cualquier corte de suministro.",
+      "recomendacion": "Consejo útil: La iluminación LED de tono cálido o neutro descansa mejor la vista y consume hasta un 80 % menos.",
+      "servicio_nombre": "Iluminación LED, Cocina y Luces de Emergencia",
+      "texto_boton": "Ver servicio: Iluminación LED y Luces de Emergencia",
+      "url_servicio": "https://www.electricistavalencia.com/servicios/cambiar-luz-led-cocina"
     },
     {
       "id": "noticia-14",

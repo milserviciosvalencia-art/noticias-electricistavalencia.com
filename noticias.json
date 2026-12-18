@@ -1,6 +1,6 @@
 {
-  "actualizado": "17 de diciembre de 2026",
-  "actualizado_iso": "2026-12-17T15:03:41.800642+01:00",
+  "actualizado": "18 de diciembre de 2026",
+  "actualizado_iso": "2026-12-18T14:43:03.978095+01:00",
   "total": 18,
   "urls": {
     "inicio": "https://www.electricistavalencia.com/",
@@ -11,6 +11,36 @@
   "noticias": [
     {
       "id": "noticia-01",
+      "titulo": "Cortes de luz en Valencia en la semana de Navidad: días, calles y horarios",
+      "fecha": "18 dic 2026",
+      "fecha_larga": "18 de diciembre de 2026",
+      "fecha_iso": "2026-12-18",
+      "medio": "Las Provincias",
+      "categoria_clave": "apagon",
+      "categoria": "Urgencias y Suministro",
+      "consejo": "💡 Cuando se va la luz en el barrio o salta el interruptor general, un cuadro bien protegido evita que la vuelta de la corriente dañe tu nevera o televisor.",
+      "recomendacion": "Consejo útil: Si se va la luz solo en tu vivienda, prueba a bajar todos los automáticos del cuadro y subirlos uno a uno despacio.",
+      "servicio_nombre": "Electricista de Urgencias en Valencia",
+      "texto_boton": "Ver servicio: Urgencias Eléctricas",
+      "url_servicio": "https://www.electricistavalencia.com/servicios/urgencias"
+    },
+    {
+      "id": "noticia-02",
+      "titulo": "Argentina: Apagón masivo deja sin servicio al norte del país",
+      "fecha": "18 dic 2026",
+      "fecha_larga": "18 de diciembre de 2026",
+      "fecha_iso": "2026-12-17",
+      "medio": "Ciudad Valencia",
+      "categoria_clave": "apagon",
+      "categoria": "Urgencias y Suministro",
+      "consejo": "💡 Ante un corte imprevisto de luz en casa o en tu negocio, contar con un instalador cercano en Valencia que acuda rápido te devuelve la normalidad sin complicaciones.",
+      "recomendacion": "Consejo útil: Si se va la luz solo en tu vivienda, prueba a bajar todos los automáticos del cuadro y subirlos uno a uno despacio.",
+      "servicio_nombre": "Electricista de Urgencias en Valencia",
+      "texto_boton": "Ver servicio: Urgencias Eléctricas",
+      "url_servicio": "https://www.electricistavalencia.com/servicios/urgencias"
+    },
+    {
+      "id": "noticia-03",
       "titulo": "Narón autoriza la nueva subestación eléctrica de Faxín",
       "fecha": "17 dic 2026",
       "fecha_larga": "17 de diciembre de 2026",
@@ -25,7 +55,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios"
     },
     {
-      "id": "noticia-02",
+      "id": "noticia-04",
       "titulo": "Desalojan un edificio en Valencia tras un incendio eléctrico que deja a 380 vecinos sin luz",
       "fecha": "14 dic 2026",
       "fecha_larga": "14 de diciembre de 2026",
@@ -40,7 +70,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/instalaciones-electricas"
     },
     {
-      "id": "noticia-03",
+      "id": "noticia-05",
       "titulo": "Un incendio eléctrico desaloja un edificio en la calle Brasil de València",
       "fecha": "14 dic 2026",
       "fecha_larga": "14 de diciembre de 2026",
@@ -55,7 +85,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/instalaciones-electricas"
     },
     {
-      "id": "noticia-04",
+      "id": "noticia-06",
       "titulo": "Pol Brau, experto en IA y energía: la inteligencia artificial puede ayudar a ahorrar dinero en la factura de la luz",
       "fecha": "14 dic 2026",
       "fecha_larga": "14 de diciembre de 2026",
@@ -70,7 +100,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/aumentos-de-potencia"
     },
     {
-      "id": "noticia-05",
+      "id": "noticia-07",
       "titulo": "TÜV SÜD propone conseguir una iluminación navideña con un menor impacto energético sin renunciar a la decoración",
       "fecha": "14 dic 2026",
       "fecha_larga": "14 de diciembre de 2026",
@@ -85,7 +115,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/cambiar-luz-led-cocina"
     },
     {
-      "id": "noticia-06",
+      "id": "noticia-08",
       "titulo": "Plan Renove de Aire Acondicionado 2026: guía para beneficiarte de las ayudas",
       "fecha": "14 dic 2026",
       "fecha_larga": "14 de diciembre de 2026",
@@ -100,52 +130,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/aire-acondicionado"
     },
     {
-      "id": "noticia-07",
-      "titulo": "Expropiación en Fene por la línea eléctrica de Castro",
-      "fecha": "14 dic 2026",
-      "fecha_larga": "14 de diciembre de 2026",
-      "fecha_iso": "2026-12-14",
-      "medio": "boletinbien.com",
-      "categoria_clave": "general",
-      "categoria": "Servicios Eléctricos",
-      "consejo": "💡 Cuidar la electricidad de casa con pequeñas mejoras preventivas es la forma más cómoda y económica de disfrutar de tu hogar con total tranquilidad.",
-      "recomendacion": "Consejo útil: Una revisión visual preventiva de tu cuadro y enchufes principales te aporta tranquilidad para muchos años.",
-      "servicio_nombre": "Catálogo Completo de Servicios Eléctricos",
-      "texto_boton": "Ver todos nuestros servicios eléctricos",
-      "url_servicio": "https://www.electricistavalencia.com/servicios"
-    },
-    {
-      "id": "noticia-08",
-      "titulo": "Óscar, experto energético: \"Bajar la temperatura del aire acondicionado un grado ahorra unos 39 € este invierno\"",
-      "fecha": "13 dic 2026",
-      "fecha_larga": "13 de diciembre de 2026",
-      "fecha_iso": "2026-12-13",
-      "medio": "El Español",
-      "categoria_clave": "automatismos",
-      "categoria": "Climatización y Ahorro",
-      "consejo": "💡 Una instalación de climatización bien dimensionada refresca o calienta tu vivienda gastando menos energía y cuidando el resto de tus electrodomésticos.",
-      "recomendacion": "Consejo útil: Una temperatura suave de 24-25 ºC en verano mantiene el hogar fresco sin sobrecargar la línea eléctrica.",
-      "servicio_nombre": "Instalación de Aire Acondicionado y Climatización",
-      "texto_boton": "Ver servicio: Instalar Aire Acondicionado",
-      "url_servicio": "https://www.electricistavalencia.com/servicios/aire-acondicionado"
-    },
-    {
       "id": "noticia-09",
-      "titulo": "Cortes de luz en Valencia del 12 al 18 de diciembre: municipios, calles y horarios",
-      "fecha": "12 dic 2026",
-      "fecha_larga": "12 de diciembre de 2026",
-      "fecha_iso": "2026-12-12",
-      "medio": "Las Provincias",
-      "categoria_clave": "apagon",
-      "categoria": "Urgencias y Suministro",
-      "consejo": "💡 Cuando se va la luz en el barrio o salta el interruptor general, un cuadro bien protegido evita que la vuelta de la corriente dañe tu nevera o televisor.",
-      "recomendacion": "Consejo útil: Si se va la luz solo en tu vivienda, prueba a bajar todos los automáticos del cuadro y subirlos uno a uno despacio.",
-      "servicio_nombre": "Electricista de Urgencias en Valencia",
-      "texto_boton": "Ver servicio: Urgencias Eléctricas",
-      "url_servicio": "https://www.electricistavalencia.com/servicios/urgencias"
-    },
-    {
-      "id": "noticia-10",
       "titulo": "Cuánto costará mantener las farolas y el alumbrado de Valencia",
       "fecha": "12 dic 2026",
       "fecha_larga": "12 de diciembre de 2026",
@@ -160,7 +145,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/cambiar-luz-led-cocina"
     },
     {
-      "id": "noticia-11",
+      "id": "noticia-10",
       "titulo": "Una avería eléctrica provoca retrasos en todas las líneas de Metrovalencia durante la mañana",
       "fecha": "11 dic 2026",
       "fecha_larga": "11 de diciembre de 2026",
@@ -175,15 +160,30 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/reparaciones-y-averias-electricas"
     },
     {
+      "id": "noticia-11",
+      "titulo": "Javier Dasí, experto energético, explica cómo calentar la casa durante una ola de frío: calefacción, estufas o radiadores",
+      "fecha": "10 dic 2026",
+      "fecha_larga": "10 de diciembre de 2026",
+      "fecha_iso": "2026-12-10",
+      "medio": "Levante-EMV",
+      "categoria_clave": "general",
+      "categoria": "Servicios Eléctricos",
+      "consejo": "💡 Cuidar la electricidad de casa con pequeñas mejoras preventivas es la forma más cómoda y económica de disfrutar de tu hogar con total tranquilidad.",
+      "recomendacion": "Consejo útil: Una revisión visual preventiva de tu cuadro y enchufes principales te aporta tranquilidad para muchos años.",
+      "servicio_nombre": "Catálogo Completo de Servicios Eléctricos",
+      "texto_boton": "Ver todos nuestros servicios eléctricos",
+      "url_servicio": "https://www.electricistavalencia.com/servicios"
+    },
+    {
       "id": "noticia-12",
-      "titulo": "El cambio de hora puede subir el precio de tu factura de la luz: \"Cada vez que abres el frigorífico, el consumo se dispara\"",
-      "fecha": "26 oct 2026",
-      "fecha_larga": "26 de octubre de 2026",
-      "fecha_iso": "2026-10-26",
-      "medio": "La Razón",
+      "titulo": "ASECOMVAL pone el foco en el ahorro energético de empresas y hogares mediante el asesoramiento personalizado",
+      "fecha": "22 nov 2026",
+      "fecha_larga": "22 de noviembre de 2026",
+      "fecha_iso": "2026-11-22",
+      "medio": "Stick Noticias",
       "categoria_clave": "automatismos",
       "categoria": "Potencia y Boletines",
-      "consejo": "💡 Con los años añadimos nuevos equipos en casa; ajustar la potencia o poner al día el boletín eléctrico te permite encender varios electrodomésticos a la vez sin que salte la luz.",
+      "consejo": "💡 Revisar el reparto de consumo en tu instalación ayuda a aprovechar mejor la energía contratada y a ahorrar en la factura de la luz con tranquilidad.",
       "recomendacion": "Consejo útil: Si te salta el automático al poner el horno y la lavadora a la vez, te asesoramos sobre si conviene separar circuitos o ampliar potencia.",
       "servicio_nombre": "Aumento de Potencia y Boletín Eléctrico",
       "texto_boton": "Ver servicio: Aumentos de Potencia",

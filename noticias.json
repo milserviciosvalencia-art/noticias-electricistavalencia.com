@@ -1,6 +1,6 @@
 {
-  "actualizado": "24 de diciembre de 2026",
-  "actualizado_iso": "2026-12-24T15:43:42.916030+01:00",
+  "actualizado": "25 de diciembre de 2026",
+  "actualizado_iso": "2026-12-25T15:37:04.856040+01:00",
   "total": 18,
   "urls": {
     "inicio": "https://www.electricistavalencia.com/",
@@ -11,6 +11,21 @@
   "noticias": [
     {
       "id": "noticia-01",
+      "titulo": "Explosión de un horno de gas en restaurante de la vía Cali-Yumbo dejó cuatro heridos",
+      "fecha": "24 dic 2026",
+      "fecha_larga": "24 de diciembre de 2026",
+      "fecha_iso": "2026-12-24",
+      "medio": "Minuto30",
+      "categoria_clave": "incendio",
+      "categoria": "Electrodomésticos y Cocina",
+      "consejo": "💡 Al instalar o renovar tu horno en la cocina, dejar su conexión eléctrica revisada por un profesional evita que salte la luz cuando estás cocinando.",
+      "recomendacion": "Consejo útil: Asegúrate de que el enchufe del horno sea accesible y tenga su propio interruptor identificado en el cuadro.",
+      "servicio_nombre": "Instalación y Conexión de Horno Eléctrico",
+      "texto_boton": "Ver servicio: Instalación de Horno",
+      "url_servicio": "https://www.electricistavalencia.com/servicios/cambiar-horno"
+    },
+    {
+      "id": "noticia-02",
       "titulo": "Begasa moderniza la red eléctrica en Lugo con 61.553 €",
       "fecha": "24 dic 2026",
       "fecha_larga": "24 de diciembre de 2026",
@@ -25,7 +40,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios"
     },
     {
-      "id": "noticia-02",
+      "id": "noticia-03",
       "titulo": "Licitación abierta para mejorar el alumbrado público en diversas zonas de Valencia",
       "fecha": "23 dic 2026",
       "fecha_larga": "23 de diciembre de 2026",
@@ -40,22 +55,37 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/cambiar-luz-led-cocina"
     },
     {
-      "id": "noticia-03",
-      "titulo": "Luz verde a la instalación eléctrica del nuevo Lidl en Viesques",
+      "id": "noticia-04",
+      "titulo": "Plan Renove de Aire Acondicionado 2026: guía para beneficiarte de las ayudas",
       "fecha": "22 dic 2026",
       "fecha_larga": "22 de diciembre de 2026",
       "fecha_iso": "2026-12-22",
-      "medio": "boletinbien.com",
-      "categoria_clave": "incendio",
-      "categoria": "Instalaciones y Reformas",
-      "consejo": "💡 Si tu vivienda o local tiene más de 20 años, revisar o poner al día la instalación eléctrica es la mejor inversión en confort, ahorro y tranquilidad para toda la familia.",
-      "recomendacion": "Consejo útil: Etiquetar cada interruptor del cuadro de luces (Cocina, Salón, Enchufes, Clima) facilita muchísimo el uso diario.",
-      "servicio_nombre": "Instalaciones Eléctricas, Reformas y Boletines",
-      "texto_boton": "Ver servicio: Instalaciones y Reformas Eléctricas",
-      "url_servicio": "https://www.electricistavalencia.com/servicios/instalaciones-electricas"
+      "medio": "Repsol",
+      "categoria_clave": "automatismos",
+      "categoria": "Climatización y Ahorro",
+      "consejo": "💡 Una instalación de climatización bien dimensionada refresca o calienta tu vivienda gastando menos energía y cuidando el resto de tus electrodomésticos.",
+      "recomendacion": "Consejo útil: Una temperatura suave de 24-25 ºC en verano mantiene el hogar fresco sin sobrecargar la línea eléctrica.",
+      "servicio_nombre": "Instalación de Aire Acondicionado y Climatización",
+      "texto_boton": "Ver servicio: Instalar Aire Acondicionado",
+      "url_servicio": "https://www.electricistavalencia.com/servicios/aire-acondicionado"
     },
     {
-      "id": "noticia-04",
+      "id": "noticia-05",
+      "titulo": "Tarifas eléctricas baratas y poco conocidas",
+      "fecha": "22 dic 2026",
+      "fecha_larga": "22 de diciembre de 2026",
+      "fecha_iso": "2026-12-22",
+      "medio": "www.ocu.org",
+      "categoria_clave": "general",
+      "categoria": "Servicios Eléctricos",
+      "consejo": "💡 Contar con un electricista autorizado de confianza en Valencia te permite resolver cualquier consulta, mejora o revisión en tu hogar con trato cercano y presupuesto claro.",
+      "recomendacion": "Consejo útil: Una revisión visual preventiva de tu cuadro y enchufes principales te aporta tranquilidad para muchos años.",
+      "servicio_nombre": "Catálogo Completo de Servicios Eléctricos",
+      "texto_boton": "Ver todos nuestros servicios eléctricos",
+      "url_servicio": "https://www.electricistavalencia.com/servicios"
+    },
+    {
+      "id": "noticia-06",
       "titulo": "El campo de fútbol Sant Gregori de Torrent se pone al día: 133.000 euros para una iluminación LED homologada para televisión",
       "fecha": "21 dic 2026",
       "fecha_larga": "21 de diciembre de 2026",
@@ -70,7 +100,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/cambiar-luz-led-cocina"
     },
     {
-      "id": "noticia-05",
+      "id": "noticia-07",
       "titulo": "Reforma eléctrica en la sede del Consell del Tarragonès",
       "fecha": "21 dic 2026",
       "fecha_larga": "21 de diciembre de 2026",
@@ -85,22 +115,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/instalaciones-electricas"
     },
     {
-      "id": "noticia-06",
-      "titulo": "Hidrocantábrico moderniza la red eléctrica de Perlora",
-      "fecha": "21 dic 2026",
-      "fecha_larga": "21 de diciembre de 2026",
-      "fecha_iso": "2026-12-21",
-      "medio": "boletinbien.com",
-      "categoria_clave": "general",
-      "categoria": "Servicios Eléctricos",
-      "consejo": "💡 Contar con un electricista autorizado de confianza en Valencia te permite resolver cualquier consulta, mejora o revisión en tu hogar con trato cercano y presupuesto claro.",
-      "recomendacion": "Consejo útil: Una revisión visual preventiva de tu cuadro y enchufes principales te aporta tranquilidad para muchos años.",
-      "servicio_nombre": "Catálogo Completo de Servicios Eléctricos",
-      "texto_boton": "Ver todos nuestros servicios eléctricos",
-      "url_servicio": "https://www.electricistavalencia.com/servicios"
-    },
-    {
-      "id": "noticia-07",
+      "id": "noticia-08",
       "titulo": "La factura de la luz esconde un gasto de hasta 250 euros al año que puedes evitar con un simple gesto",
       "fecha": "20 dic 2026",
       "fecha_larga": "20 de diciembre de 2026",
@@ -113,21 +128,6 @@
       "servicio_nombre": "Aumento de Potencia y Boletín Eléctrico",
       "texto_boton": "Ver servicio: Aumentos de Potencia",
       "url_servicio": "https://www.electricistavalencia.com/servicios/aumentos-de-potencia"
-    },
-    {
-      "id": "noticia-08",
-      "titulo": "Cortes de luz en Valencia del 21 al 23 de diciembre: municipios, calles y horarios",
-      "fecha": "19 dic 2026",
-      "fecha_larga": "19 de diciembre de 2026",
-      "fecha_iso": "2026-12-19",
-      "medio": "El Periódico de Aquí",
-      "categoria_clave": "apagon",
-      "categoria": "Urgencias y Suministro",
-      "consejo": "💡 Ante un corte imprevisto de luz en casa o en tu negocio, contar con un instalador cercano en Valencia que acuda rápido te devuelve la normalidad sin complicaciones.",
-      "recomendacion": "Consejo útil: Si se va la luz solo en tu vivienda, prueba a bajar todos los automáticos del cuadro y subirlos uno a uno despacio.",
-      "servicio_nombre": "Electricista de Urgencias en Valencia",
-      "texto_boton": "Ver servicio: Urgencias Eléctricas",
-      "url_servicio": "https://www.electricistavalencia.com/servicios/urgencias"
     },
     {
       "id": "noticia-09",
@@ -146,18 +146,18 @@
     },
     {
       "id": "noticia-10",
-      "titulo": "Pol Brau, experto en IA y energía: la inteligencia artificial puede ayudar a ahorrar dinero en la factura de la luz",
+      "titulo": "Desalojan un edificio en Valencia tras un incendio eléctrico que deja a 380 vecinos sin luz",
       "fecha": "14 dic 2026",
       "fecha_larga": "14 de diciembre de 2026",
       "fecha_iso": "2026-12-14",
-      "medio": "El Español",
-      "categoria_clave": "automatismos",
-      "categoria": "Potencia y Boletines",
-      "consejo": "💡 Con los años añadimos nuevos equipos en casa; ajustar la potencia o poner al día el boletín eléctrico te permite encender varios electrodomésticos a la vez sin que salte la luz.",
-      "recomendacion": "Consejo útil: Si te salta el automático al poner el horno y la lavadora a la vez, te asesoramos sobre si conviene separar circuitos o ampliar potencia.",
-      "servicio_nombre": "Aumento de Potencia y Boletín Eléctrico",
-      "texto_boton": "Ver servicio: Aumentos de Potencia",
-      "url_servicio": "https://www.electricistavalencia.com/servicios/aumentos-de-potencia"
+      "medio": "TarifaLuzHora",
+      "categoria_clave": "incendio",
+      "categoria": "Instalaciones y Reformas",
+      "consejo": "💡 Una instalación eléctrica moderna y certificada revaloriza tu vivienda y te permite disfrutar de todos tus aparatos con total confianza.",
+      "recomendacion": "Consejo útil: Etiquetar cada interruptor del cuadro de luces (Cocina, Salón, Enchufes, Clima) facilita muchísimo el uso diario.",
+      "servicio_nombre": "Instalaciones Eléctricas, Reformas y Boletines",
+      "texto_boton": "Ver servicio: Instalaciones y Reformas Eléctricas",
+      "url_servicio": "https://www.electricistavalencia.com/servicios/instalaciones-electricas"
     },
     {
       "id": "noticia-11",

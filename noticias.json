@@ -1,6 +1,6 @@
 {
-  "actualizado": "25 de diciembre de 2026",
-  "actualizado_iso": "2026-12-25T15:37:04.856040+01:00",
+  "actualizado": "26 de diciembre de 2026",
+  "actualizado_iso": "2026-12-26T15:00:48.035769+01:00",
   "total": 18,
   "urls": {
     "inicio": "https://www.electricistavalencia.com/",
@@ -11,21 +11,6 @@
   "noticias": [
     {
       "id": "noticia-01",
-      "titulo": "Explosión de un horno de gas en restaurante de la vía Cali-Yumbo dejó cuatro heridos",
-      "fecha": "24 dic 2026",
-      "fecha_larga": "24 de diciembre de 2026",
-      "fecha_iso": "2026-12-24",
-      "medio": "Minuto30",
-      "categoria_clave": "incendio",
-      "categoria": "Electrodomésticos y Cocina",
-      "consejo": "💡 Al instalar o renovar tu horno en la cocina, dejar su conexión eléctrica revisada por un profesional evita que salte la luz cuando estás cocinando.",
-      "recomendacion": "Consejo útil: Asegúrate de que el enchufe del horno sea accesible y tenga su propio interruptor identificado en el cuadro.",
-      "servicio_nombre": "Instalación y Conexión de Horno Eléctrico",
-      "texto_boton": "Ver servicio: Instalación de Horno",
-      "url_servicio": "https://www.electricistavalencia.com/servicios/cambiar-horno"
-    },
-    {
-      "id": "noticia-02",
       "titulo": "Begasa moderniza la red eléctrica en Lugo con 61.553 €",
       "fecha": "24 dic 2026",
       "fecha_larga": "24 de diciembre de 2026",
@@ -40,7 +25,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios"
     },
     {
-      "id": "noticia-03",
+      "id": "noticia-02",
       "titulo": "Licitación abierta para mejorar el alumbrado público en diversas zonas de Valencia",
       "fecha": "23 dic 2026",
       "fecha_larga": "23 de diciembre de 2026",
@@ -55,7 +40,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/cambiar-luz-led-cocina"
     },
     {
-      "id": "noticia-04",
+      "id": "noticia-03",
       "titulo": "Plan Renove de Aire Acondicionado 2026: guía para beneficiarte de las ayudas",
       "fecha": "22 dic 2026",
       "fecha_larga": "22 de diciembre de 2026",
@@ -70,7 +55,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/aire-acondicionado"
     },
     {
-      "id": "noticia-05",
+      "id": "noticia-04",
       "titulo": "Tarifas eléctricas baratas y poco conocidas",
       "fecha": "22 dic 2026",
       "fecha_larga": "22 de diciembre de 2026",
@@ -85,7 +70,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios"
     },
     {
-      "id": "noticia-06",
+      "id": "noticia-05",
       "titulo": "El campo de fútbol Sant Gregori de Torrent se pone al día: 133.000 euros para una iluminación LED homologada para televisión",
       "fecha": "21 dic 2026",
       "fecha_larga": "21 de diciembre de 2026",
@@ -100,7 +85,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/cambiar-luz-led-cocina"
     },
     {
-      "id": "noticia-07",
+      "id": "noticia-06",
       "titulo": "Reforma eléctrica en la sede del Consell del Tarragonès",
       "fecha": "21 dic 2026",
       "fecha_larga": "21 de diciembre de 2026",
@@ -115,7 +100,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/instalaciones-electricas"
     },
     {
-      "id": "noticia-08",
+      "id": "noticia-07",
       "titulo": "La factura de la luz esconde un gasto de hasta 250 euros al año que puedes evitar con un simple gesto",
       "fecha": "20 dic 2026",
       "fecha_larga": "20 de diciembre de 2026",
@@ -130,7 +115,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/aumentos-de-potencia"
     },
     {
-      "id": "noticia-09",
+      "id": "noticia-08",
       "titulo": "Cortes de luz en Valencia en la semana de Navidad: días, calles y horarios",
       "fecha": "18 dic 2026",
       "fecha_larga": "18 de diciembre de 2026",
@@ -145,7 +130,7 @@
       "url_servicio": "https://www.electricistavalencia.com/servicios/urgencias"
     },
     {
-      "id": "noticia-10",
+      "id": "noticia-09",
       "titulo": "Desalojan un edificio en Valencia tras un incendio eléctrico que deja a 380 vecinos sin luz",
       "fecha": "14 dic 2026",
       "fecha_larga": "14 de diciembre de 2026",
@@ -158,6 +143,21 @@
       "servicio_nombre": "Instalaciones Eléctricas, Reformas y Boletines",
       "texto_boton": "Ver servicio: Instalaciones y Reformas Eléctricas",
       "url_servicio": "https://www.electricistavalencia.com/servicios/instalaciones-electricas"
+    },
+    {
+      "id": "noticia-10",
+      "titulo": "Pol Brau, experto en IA y energía: la inteligencia artificial puede ayudar a ahorrar dinero en la factura de la luz",
+      "fecha": "14 dic 2026",
+      "fecha_larga": "14 de diciembre de 2026",
+      "fecha_iso": "2026-12-14",
+      "medio": "El Español",
+      "categoria_clave": "automatismos",
+      "categoria": "Potencia y Boletines",
+      "consejo": "💡 Con los años añadimos nuevos equipos en casa; ajustar la potencia o poner al día el boletín eléctrico te permite encender varios electrodomésticos a la vez sin que salte la luz.",
+      "recomendacion": "Consejo útil: Si te salta el automático al poner el horno y la lavadora a la vez, te asesoramos sobre si conviene separar circuitos o ampliar potencia.",
+      "servicio_nombre": "Aumento de Potencia y Boletín Eléctrico",
+      "texto_boton": "Ver servicio: Aumentos de Potencia",
+      "url_servicio": "https://www.electricistavalencia.com/servicios/aumentos-de-potencia"
     },
     {
       "id": "noticia-11",
@@ -176,11 +176,11 @@
     },
     {
       "id": "noticia-12",
-      "titulo": "Retrasos a primera hora en todas las líneas de Metrovalencia por una avería eléctrica",
+      "titulo": "Metrovalencia registra retrasos en sus líneas de metro por una avería eléctrica y problemas de señalización",
       "fecha": "11 dic 2026",
       "fecha_larga": "11 de diciembre de 2026",
       "fecha_iso": "2026-12-11",
-      "medio": "ESdiario",
+      "medio": "Actualidad Valencia",
       "categoria_clave": "averia",
       "categoria": "Reparaciones y Averías",
       "consejo": "💡 Si notas que alguna luz parpadea o que un interruptor del cuadro baja de vez en cuando, revisarlo a tiempo con un instalador de confianza lo soluciona de forma sencilla y definitiva.",
